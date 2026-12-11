@@ -11,3 +11,6 @@ enableRobotsTXT = true
 [taxonomies]
   tag = "tags"
   category = "categories"
+
+[params]
+description = "Compare eSIM plans by country, data amount, and price. Stay connected abroad without roaming fees."

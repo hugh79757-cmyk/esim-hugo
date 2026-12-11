@@ -1,0 +1,22 @@
+# esim-hugo SEO/GEO 정보
+# 사이트: https://esim.techpawz.com/
+
+## Site topic
+Compare eSIM plans by country, data amount, and price.
+Guides for staying connected abroad without roaming fees.
+
+## Main paths
+- / : Home (latest posts)
+- /posts/ : All posts
+- /posts/<slug>/ : Individual guide
+- /categories/ : Posts by category
+- /tags/ : Posts by tag
+
+## Sitemap
+- /sitemap.xml : All post URLs and modification dates
+- /index.xml : RSS feed
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD (title/description/datePublished/dateModified/permalink)
+- Default image: /og-default.jpg
